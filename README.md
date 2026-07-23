@@ -2,7 +2,7 @@
 
 A Vue 3 (Vite) frontend for a course listing web application, allowing users to view, add, and edit college courses through a browser-based interface.
 
-> **Note:** This is the frontend half of a two-repo project. The companion backend repo (Node/Express) lives here: **[course-listing-backend](LINK_TO_YOUR_BACKEND_REPO)** — the two work together as a single application.
+> **Note:** This is the frontend half of a two-repo project. The companion backend repo (Node/Express) lives here: **[course-listing-backend](https://github.com/chloewalkerrr/course-listing-backend.git)** — the two work together as a single application.
 
 This was a **group project** built by a team of four as part of CMSC 4123 (Software Engineering IV), following Agile/Scrum methodology across three one-week sprints. We worked in feature branches off a shared `dev` branch, used pull requests to review each other's work, and set up GitHub Actions to auto-deploy to AWS on merge.
 
